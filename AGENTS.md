@@ -1,5 +1,7 @@
 # ServerBase
 
+Landing: land (set 2026-12-14)
+
 Shared library for Standalone apps, in two halves: `@standalone/server-base` (Node, `server/`), the crash-report and
 support-chat logic AppOutlet and PZLServer share, and the **ServerBase** Swift package (root `Package.swift`,
 `Sources/`, `Tests/`), the client side StoreKeeper and PZL share. Node is pure logic only: no database tables, routes,
